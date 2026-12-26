@@ -10,6 +10,16 @@ O Blitz carrega os anúncios por um sistema de leilão (Aditude + Prebid) que ch
 
 O ponto principal é o `aditude.io`, que carrega o sistema de anúncios.
 
+## Tem vírus?
+
+**Não.** O projeto é só texto: não tem `.exe` nem nada escondido. Dá para abrir qualquer arquivo aqui no GitHub ou no Bloco de Notas e ler o que ele faz.
+
+- `instalar.ps1` cria um backup do arquivo hosts, adiciona os domínios de propaganda apontando para `0.0.0.0` (ou seja, para lugar nenhum) e limpa o cache de DNS.
+- `desinstalar.ps1` restaura o backup.
+- Nenhum dos scripts baixa nada da internet, instala programas ou envia dados.
+
+O Windows pode mostrar um aviso de segurança ao rodar o script, como faz com qualquer script baixado. Alguns antivírus também desconfiam de programas que mexem no arquivo hosts. Os dois avisos são normais: aqui o hosts só é usado para bloquear propaganda, sem redirecionar nenhum site.
+
 ## Como usar
 
 1. Baixe o repositório (**Code → Download ZIP**) e extraia.
